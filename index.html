@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FactFlip - Fun Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🤹 FactFlip</h1>
+    <button id="modeToggle">🌙</button>
+  </header>
+
+  <section class="controls">
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+      <option value="science">🔬 Science</option>
+      <option value="history">📜 History</option>
+      <option value="animals">🐾 Animals</option>
+      <option value="space">🚀 Space</option>
+      <option value="technology">💻 Technology</option>
+      <option value="india">🇮🇳 India</option>
+      <option value="human">🧍 Human Body</option>
+    </select>
+    <input type="text" id="searchBar" placeholder="Search facts...">
+  </section>
+
+  <section class="fact-card" id="factCard">
+    <div class="front">Click to Flip!</div>
+    <div class="back" id="factText"></div>
+  </section>
+
+  <div class="buttons">
+    <button id="newFact">🔄 New Fact</button>
+    <button id="copyFact">📋 Copy</button>
+    <button id="shareFact">📤 Share</button>
+    <button id="saveFact">⭐ Save</button>
+  </div>
+
+  <section id="dailyFact"></section>
+  <section id="quizMode"></section>
+
+  <script src="script.js"></script>
+</body>
+</html>
